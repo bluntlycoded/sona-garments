@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Your cart – Sona Garments</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&family=Source+Serif+4:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main>
+<div class="wrap" style="padding-top:64px;padding-bottom:120px">
+  <p class="eyebrow">Your cart</p><h1 class="serif cart-h">Cart &amp; <em>checkout.</em></h1>
+  <div class="checkout-grid">
+    <div id="cart"></div>
+    <div>
+    <div id="login-box" class="login-box" hidden></div>
+    <form id="checkout" hidden>
+      <p class="signed" hidden>Signed in as <b id="me-email"></b> · <a href="#" id="signout">Not you?</a></p>
+      <fieldset><legend class="eyebrow">1 · Your details</legend>
+        <label>Parent name<input name="name" required autocomplete="name"></label>
+        <label>Mobile number<input name="phone" required type="tel" inputmode="tel" pattern="[+0-9 ]{10,15}" autocomplete="tel" placeholder="10-digit mobile"></label>
+        <div class="two"><label>Student name (optional)<input name="student"></label><label>Class (optional)<input name="class" placeholder="e.g. 4th B"></label></div>
+      </fieldset>
+      <fieldset><legend class="eyebrow">2 · Pickup or delivery</legend>
+        <label class="radio"><input type="radio" name="fulfilment" value="pickup" checked> <span><b>Pick up from our shop</b> · Free<br><small>Near DPS Dwarka, Sector 3 · Mon – Sat, 8 AM – 2 PM</small></span></label>
+        <label class="radio"><input type="radio" name="fulfilment" value="delivery"> <span><b>Home delivery</b> · ₹80–₹160 by distance<br><small>Charge depends on distance from our shop</small></span></label>
+        <div id="addr" hidden>
+          <label>Full address<textarea name="address" data-req rows="3" autocomplete="street-address"></textarea></label>
+          <label>Pincode<input name="pincode" data-req inputmode="numeric" pattern="[0-9]{6}" autocomplete="postal-code"></label>
+          <button type="button" class="btn ghost" id="locate">Use my location</button>
+          <p class="note">This gives the exact delivery charge. It is only used to work out the distance from our shop.</p>
+        </div>
+      </fieldset>
+      <fieldset><legend class="eyebrow">3 · Payment</legend>
+        <label class="radio" id="pay-online" hidden><input type="radio" name="pay" value="online"> <span><b>Pay online</b><br><small>UPI, cards, netbanking, wallets (secured by Razorpay)</small></span></label>
+        <label class="radio"><input type="radio" name="pay" value="cod" checked> <span><b>Pay on delivery or at pickup</b><br><small>Pay when you receive or collect your order</small></span></label>
+      </fieldset>
+      <label>Notes for the shop (optional)<textarea name="notes" rows="2"></textarea></label>
+      <div class="sum" id="sum"></div>
+      <button class="btn wide" id="place" type="submit">Place order</button>
+      <p class="err" id="err" role="alert"></p>
+      <p class="note">By placing the order you agree to our <a href="policies.html#terms">terms</a> and <a href="policies.html#returns">exchange policy</a>.</p>
+    </form>
+    </div>
+  </div>
+</div>
+</main>
+<script src="app.js"></script>
+</body>
+</html>

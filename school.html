@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>School Uniform – Sona Garments</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&family=Source+Serif+4:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main>
+<div class="s-hero"><div class="wrap">
+  <p class="crumbs"><a href="index.html">Home</a> / <a href="index.html#schools">School uniforms</a> / <span id="s-crumb"></span></p>
+  <div class="s-title"><div class="logo"><img id="s-logo" alt=""></div><h1 class="serif" id="s-name"></h1></div>
+  <p id="s-intro"></p>
+  <p id="s-filters-note">Use the filters to choose Summer or Winter, Boys or Girls, and the class group. Every item has a size chart.</p>
+  <p>Visit us near DPS Dwarka, Sector 3, Dwarka, New Delhi 110078 (Mon – Sat, 8 AM – 2 PM), or order online for home delivery or pickup.</p>
+</div></div>
+
+<div class="filters"><div class="wrap">
+  <div class="chips"><span class="eyebrow">Season</span>
+    <button class="chip" data-k="season" data-v="all" aria-pressed="true">All</button>
+    <button class="chip" data-k="season" data-v="summer" aria-pressed="false">Summer</button>
+    <button class="chip" data-k="season" data-v="winter" aria-pressed="false">Winter</button>
+  </div>
+  <div class="chips" id="for-chips"><span class="eyebrow">For</span>
+    <button class="chip" data-k="for" data-v="all" aria-pressed="true">Boys &amp; girls</button>
+    <button class="chip" data-k="for" data-v="boys" aria-pressed="false">Boys</button>
+    <button class="chip" data-k="for" data-v="girls" aria-pressed="false">Girls</button>
+  </div>
+  <div class="chips"><span class="eyebrow">Class</span>
+    <button class="chip" data-k="stage" data-v="all" aria-pressed="true">All</button>
+    <button class="chip" data-k="stage" data-v="pre" aria-pressed="false">Pre-school</button>
+    <button class="chip" data-k="stage" data-v="primary" aria-pressed="false">1–5</button>
+    <button class="chip" data-k="stage" data-v="senior" aria-pressed="false">6–12</button>
+  </div>
+  <span id="count" class="count"></span>
+</div></div>
+
+<div class="wrap" id="school" style="padding-bottom:120px"></div>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
